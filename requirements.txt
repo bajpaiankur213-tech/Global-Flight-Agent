@@ -1,0 +1,10 @@
+langgraph
+langgraph-checkpoint-sqlite
+langchain
+langchain-groq
+python-dotenv
+requests
+beautifulsoup4
+airportsdata
+ddgs
+tavily-python
